@@ -1,0 +1,28 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "config": {"view": {"stroke": null}},
+  "title": ["Change in Canadian merchandise exports and imports by region, 2025 vs 2024"],
+  "vconcat": [
+    {
+      "data": {
+        "url":"https://raw.githubusercontent.com/nadiawhlam/nadiawhlam.github.io/refs/heads/main/wk5_scraper.csv"
+      },
+    
+      "mark": {"type":"bar"},
+      "encoding": {
+        "y": {"field": "region", "type": "nominal", "title": "","sort": ["United States", "Middle East", "Africa", "Latin America and the Caribbean", "Indo-Pacific", "Europe and Central Asia"]},
+        "x": {"field": "change_billion", "type": "quantitative", "title": "$ billion (in CAD)"},
+        "color": {"field": "flow", "type": "nominal", "scale": {"domain": ["Exports", "Imports"], "range": ["#187292", "#BD6517"]}},
+        "yOffset": {"field":"flow"}
+      }
+    },
+
+    {
+      "width": 360,
+      "height": 30,
+      "data": {"values": [{"t": "Source: Global Affairs Canada, Statistics Canada"}]},
+      "mark": {"type": "text", "align": "left", "x": 5, "y": 15, "color": "#6b6b6b", "fontSize": 10},
+      "encoding": {"text": {"field": "t", "type": "nominal"}}
+    }
+  ]
+}

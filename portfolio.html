@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html> 
+    <!-- HTML is heirarchial: tags like this define elements on the page. 
+    Each tag does something different. For example:
+        - The <html> tag defines the whole document.
+        - The <h1> tag defines a large heading
+        - The <p> tag defines a paragraph
+        - Tags appear as an opening <div> and closing </div> pair
+    -->
+
+<head>    
+    <!-- The head tag links to resources our page needs and defines information about it. Tags in the <head> aren't displayed on the page. -->
+
+    <!-- This is a link to a stylesheet which contains rules about how each element on the page should be defined-->
+    <!-- Try swapping to example3.css or another, and take a look at each example.css to see if you understand it-->
+    <link rel="stylesheet" type="text/css" href="index.css">
+    <title>My Portfolio</title> <!-- The title displayed in the browser tab, not on the page itself -->
+
+    <!-- This is a link to the vega-lite packages which we're using to make graphs -->
+    <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+
+    <style>
+        /* CSS styles can be defined here, or in a separate CSS file */
+        #chartGrid {
+            display: flex;
+        }
+        
+    </style>
+</head>
+
+<body> 
+<!-- The body tag contains the elements that visitors to our page will see. -->
+    <h1 class="big" style="margin-bottom: 0px;"> <!-- We have added a class to the header called "big" which we can use to style it in the CSS -->
+        <!-- This is a header, it is the largest text on the page -->
+        Nadia Lam
+    </h1>
+    <p style="margin-top: 0px; color: darkblue">
+        <!-- we're setting the margin to 0px so the header and authour name are close together -->
+        Nadia Lam | <a href="https://www.linkedin.com/in/nadiawhlam/">LinkedIn</a> | <a
+            href="https://www.github.com/nadiawhlam">GitHub</a>
+    </p>
+    <h3 class="small"> <!-- We have added a class to the header called "small" which we can use to style it in the CSS -->
+        Weekly challenges for PP434: Automated Data Visualisation for Policymaking 2026/27.  
+    </h3>
+
+    <!-- We're organising the page into sections, with each section containing a chart, title and a description -->
+    <section>
+        <div class="chart-description">
+            <h2>#01. Hosting. Display charts in your own site</h2>
+            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
+                Two charts I found in the chart library and embedded using vegaEmbed.
+            </p>
+        </div>
+
+        <!-- This element will contain our vega-lite chart -->
+        <figure id="chart1"></figure>
+        <figure id="chart2"></figure>
+    </section>  
+
+    <section>
+        <div class="chart-description">
+            <h2>#02. Building. Create your own visualisations</h2>
+            <p> Two charts I created using the ECO Data Hub, featuring population and GDP of Canada.
+            </p>
+        </div>
+        <figure id="chart3"></figure>
+        <figure id="chart4"><figure>
+    </section>  
+
+    <section>
+        <div class="chart-description">
+            <h2>#03. Policy debate. Use a visualisation in policy commentary</h2>
+            <p>Should Canada increase immigration to sustain population growth and economic output?</p>
+        </div>
+        <figure id="chart5"></figure>
+        <figure id="chart6"></figure>
+        <p>Recent immigrants' unemployment reached 10.6% in 2025, versus 6.2% for the Canadian-born, suggesting newcomers struggle to find work quickly.</p>
+    </section>
+
+    <section>
+        <div class="chart-description">
+            <h2>#04. Replication. Re-create, then improve, someone else’s chart</h2>
+            <p>Here is a chart I found online</p>
+            <img src="wk4_original.png" alt="Original 3D bar chart" style="max-width:100%; width:420px;">
+        </div>
+        <p>Here is a replicated chart I made with Vega-Lite:</p>
+        <figure id="chart7"></figure>
+        <p>I replaced the 3D chart with flat bars, removed the irrelevant green highlight, and used cleaner fonts and labels.</p>
+        <figure id="chart8"></figure>
+    </section>
+
+    <section>
+        <div class="chart-description">
+            <h2>#05. Accessing data: (1) API, (2) Scraper</h2>
+            <p>Here is a chart that uses a live link to an API</p>
+        <figure id="chart9"></figure>
+            <p>Scraped Global Affairs Canada's 2025 trade report; found Figure 6 among 26 tables, then changed into tidy format.</p>
+        <figure id="chart10"></figure>
+            <p><a href="https://colab.research.google.com/drive/1KjJcLuvWQ8xojt0wVfGvmKscB-pKpVJZ#scrollTo=uBSsuPflDrsh" target="_blank">View the Colab notebook here</a></p>
+    </section>
+
+    <!-- Do you want to add more sections? -->
+        <!-- Try copying pasting the section above -->
+        <!-- You'll need to change the id of the figure "<figure id="Location2"... -->
+        <!-- ... and add a new variable for the graph spec in the script at the bottom of the page -->
+
+
+    <!-- This is a script, it's a way to run JavaScript code on the page -->
+    <script>
+        // This is a comment in JavaScript - it's a different language to HTML and CSS
+
+        let figure_1_spec = "wk1_chart1.json"; // We're storing the URL of the graph we want to display in a variable
+        // You should have a spec for a graph in this same folder. Just specify its name here, e.g. let figure_1_spec = "chart1.json"
+        vegaEmbed('#chart1', figure_1_spec) // We're using the vegaEmbed function to put a graph in the element with id figure_1
+        let figure_2_spec = "wk1_chart2.json";
+        vegaEmbed('#chart2', figure_2_spec)
+        let figure_3_spec = "wk2_chart1.json";
+        vegaEmbed('#chart3', figure_3_spec)
+        let figure_4_spec = "wk2_chart2.json";
+        vegaEmbed('#chart4', figure_4_spec)
+        let figure_5_spec = "wk3_chart1.json";
+        vegaEmbed('#chart5', figure_5_spec)
+        let figure_6_spec = "wk3_chart2.json";
+        vegaEmbed('#chart6', figure_6_spec)
+        let figure_7_spec = "wk4_replica.json";
+        vegaEmbed('#chart7', figure_7_spec)
+        let figure_8_spec = "wk4_improve.json";
+        vegaEmbed('#chart8', figure_8_spec)
+        let figure_9_spec = "wk5_chart.json";
+        vegaEmbed('#chart9', figure_9_spec)
+        let figure_10_spec = "wk5_scraper.json";
+        vegaEmbed('#chart10', figure_10_spec)
+    </script>
+
+</body>
+    
+</html>

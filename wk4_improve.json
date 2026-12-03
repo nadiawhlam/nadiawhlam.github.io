@@ -1,0 +1,44 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "config": {"view": {"stroke": null}},
+  "title": ["Prestigious Occupations in the US"],
+  "vconcat": [
+    {
+      "data": {
+        "values": [
+          {"label": "Firefighter", "value": 57},
+          {"label": "Scientist", "value": 56},
+          {"label": "Doctor", "value": 53},
+          {"label": "Nurse", "value": 52},
+          {"label": "Teacher", "value": 52},
+          {"label": "Military Officer", "value": 46},
+          {"label": "Clergy", "value": 40},
+          {"label": "Congressman", "value": 28},
+          {"label": "Lawyer", "value": 24},
+          {"label": "Athlete", "value": 20},
+          {"label": "Journalist", "value": 18},
+          {"label": "Actor", "value": 16}
+        ]
+      },
+      "encoding": {
+        "y": {"field": "label", "type": "nominal", "title": "", "sort": null, "axis": {"domain": false, "ticks": false}},
+        "x": {"field": "value", "type": "quantitative", "title": "", "axis": null}
+      },
+      "layer": [
+        {"mark": {"type": "bar", "color": "#187292"}},
+        {"transform":[{"calculate": "datum.value+'%'", "as": "label_pct"}],
+          "mark": {"type": "text", "align": "left", "dx": 4, "fontSize":10},
+          "encoding": {"text": {"field": "label_pct", "type": "nominal"}
+          }
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "height": 30,
+      "data": {"values": [{"t": "Source: The Harris Poll, July 2008"}]},
+      "mark": {"type": "text", "align": "left", "x": 5, "y": 15, "color": "#6b6b6b", "fontSize": 14},
+      "encoding": {"text": {"field": "t", "type": "nominal"}}
+    }
+  ]
+}

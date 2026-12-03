@@ -11,6 +11,6 @@
 "mark":{"type": "line","color":"red"},
 "encoding": {
 "x": {"field": "date","type": "temporal", "title": "Year"},
-"y": {"field": "value","type": "quantitative", "title": "Unemployment rate (%)"}
+"y": {"field": "value","type": "quantitative", "title": "Unemployment rate (%)", "scale": {"domain": [0, 12]}}
     }
 }

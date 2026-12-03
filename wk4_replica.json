@@ -1,0 +1,40 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": ["Proportion of respondents", "who attribute “very great prestige”", "to the following professions:"],
+  "vconcat": [
+    {
+      "data": {
+        "values": [
+          {"label": "(57%) FIREFIGHTER", "value": 57},
+          {"label": "(56) SCIENTIST", "value": 56},
+          {"label": "(53) DOCTOR", "value": 53},
+          {"label": "(52) NURSE", "value": 52},
+          {"label": "(52) TEACHER", "value": 52},
+          {"label": "(46) MILITARY OFFICER", "value": 46},
+          {"label": "(40) CLERGY", "value": 40},
+          {"label": "(28) CONGRESSMAN", "value": 28},
+          {"label": "(24) LAWYER", "value": 24},
+          {"label": "(20) ATHLETE", "value": 20},
+          {"label": "(18) JOURNALIST", "value": 18},
+          {"label": "(16) ACTOR", "value": 16}
+        ]
+      },
+      "mark": {"type": "bar"},
+      "encoding": {
+        "y": {"field": "label", "type": "nominal", "title": "", "sort": null,"axis": {"domain": false, "ticks": false}},
+        "x": {"field": "value", "type": "quantitative", "title": "", "axis": null},
+        "color": {
+          "condition": {"test": "datum.label == '(52) TEACHER'", "value": "#9bc24a"},
+          "value": "#d63c35"
+        }
+      }
+    },
+    {
+      "width": 360,
+      "height": 30,
+      "data": {"values": [{"t": "Source: The Harris Poll, July 2008"}]},
+      "mark": {"type": "text", "align": "left", "x": 0, "y": 15, "color": "#6b6b6b", "fontSize": 14},
+      "encoding": {"text": {"field": "t", "type": "nominal"}}
+    }
+  ]
+}

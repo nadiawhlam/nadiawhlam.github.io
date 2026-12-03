@@ -1,0 +1,29 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "config": {"view": {"stroke": null}},
+  "title": ["Exports of goods and services (% of GDP) - Canada"],
+  "vconcat": [
+    {
+      "data": {
+        "url":"https://api.worldbank.org/v2/country/can/indicator/NE.EXP.GNFS.ZS?format=json&per_page=100",
+        "format":{"property":"[1]"}
+      },
+      "transform":[
+        {"filter": "isValid(datum.value)"}
+      ],
+      "mark": {"type":"line","color": "#187292"},
+      "encoding": {
+        "y": {"field": "value", "type": "quantitative", "title": "% of GDP"},
+        "x": {"field": "date", "type": "temporal", "title": ""}
+      }
+    },
+
+    {
+      "width": 360,
+      "height": 30,
+      "data": {"values": [{"t": "Source: World Bank, World Development Indicators"}]},
+      "mark": {"type": "text", "align": "left", "x": 5, "y": 15, "color": "#6b6b6b", "fontSize": 10},
+      "encoding": {"text": {"field": "t", "type": "nominal"}}
+    }
+  ]
+}
