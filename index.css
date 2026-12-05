@@ -1,67 +1,209 @@
-/* This is an example CSS file. If you include it in your portfolio, it'll provide some clean and basic styling */
-/* for your page. Feel free to experiment with the values, or copy them into a new file and use that instead. */
+/* ===== Colour palette (change here, the whole site follows) ===== */
+:root {
+  --text: #1F2933;
+  --muted: #6b6b6b;
+  --accent: #187292;     /* blue */
+  --accent2: #BD6517;    /* burnt orange */
+  --line: #E8E8E8;
+  --bg: #f4f4f4;         /* light grey page, so white cards stand out */
+}
 
-/* These are comments in CSS. Comments don't do anything except explain your working to make code easier to understand. */
-
-
-body { /* We can style any HTML element by using its name - here we're styling the body */
-  /* We want text that uses a clean sans-serif font, is usually 16px big and close to black */
+/* ===== Basics ===== */
+body {
   font-family: 'Lato', Helvetica, Arial, sans-serif;
   font-size: 16px;
-  color: #333;
+  color: var(--text);
+  background: var(--bg);
   line-height: 1.6;
-  /* we want a white page, that's centered and not too wide */
-  background-color: #fff;
-  margin:0 auto;
-  max-width: 800px;
-  padding-top: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 1.5rem 40px;
 }
 
-
-/* Headings */
+/* ===== Headings ===== */
 h1, h2, h3, h4, h5, h6 {
-  color: #1176a2;
+  color: var(--accent);
   margin-top: 24px;
-  margin-bottom: 16px;
-  font-weight: 600;
+  margin-bottom: 12px;
+  font-weight: 700;
+  line-height: 1.25;
 }
+.big   { font-size: 2.5em; }
+h2     { font-size: 1.6em; }
+.small { font-size: 1.15em; color: var(--muted); font-weight: 400; }
 
-/* We want the headings to be a little bigger than the paragraph text */
-.big { /* This is the class we created in the HTML file, you can use it to style any element */
-  font-size: 2.5em;
-}
-
-h2 {
-  font-size: 1.75em;
-}
-
-.small {
-  font-size: 1.25em;
-}
-
-/* Paragraph */
+/* ===== Text ===== */
 p {
   margin-bottom: 1em;
-  font-weight: 300;
+  max-width: 65ch;
 }
 
+/* ===== One block per task ===== */
 section {
-  margin-bottom: 2.5em;  /* We want a little more space between sections */
+  margin: 2.5em 0;
+  padding-bottom: 2em;
+  border-bottom: 1px solid var(--line);
 }
 
-/* Links */
-/* We want the links to be a little more visible  and a different color */
-a {
-  color: #a72bcd;
-  text-decoration: none;
+/* ===== Text on the left, charts on the right ===== */
+.task {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  align-items: start;
 }
 
-a:hover {
-  text-decoration: underline;
+.eyebrow {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
 }
-  
-/* Images */
+
+.task-text h2 {
+  margin-top: 0;
+  font-size: 1.8em;
+}
+
+.task-charts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.task-charts .full {
+  flex-basis: 100%;
+  margin: 1rem 0 0;
+  font-size: 1.1em;
+}
+
+.task-charts .comment {
+  flex-basis: 100%;
+  margin: 0.5rem 0 0;
+  max-width: none;
+}
+
+/* ===== Cards ===== */
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  margin: 0;
+  overflow-x: auto;
+}
+
+/* ===== Technology tags ===== */
+.tag {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  color: #fff;
+  font-family: monospace;
+  font-size: 0.8rem;
+}
+.tag.blue   { background: var(--accent); }
+.tag.orange { background: var(--accent2); }
+
+/* ===== Figures and images ===== */
+figure {
+  margin: 1rem 0;
+  overflow-x: auto;
+}
+figcaption {
+  font-size: 0.85em;
+  color: var(--muted);
+}
 img {
   max-width: 100%;
   height: auto;
+}
+img.original {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+}
+
+.chart-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+}
+.chart-row figure { margin: 0; }
+
+/* ===== Page header and contents links ===== */
+.site-header { margin-bottom: 2rem; }
+.site-header .links { margin: 0.25rem 0 0.5rem; color: var(--muted); }
+
+.toc {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.toc a {
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 0.85rem;
+}
+.toc a:hover { border-color: var(--accent); }
+
+/* ===== API notes card ===== */
+.api-notes {
+  flex-basis: 100%;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  padding: 1.25rem 1.5rem;
+}
+.api-notes h4 { margin: 0 0 0.5rem; color: var(--accent); }
+.api-notes ul { padding-left: 1.2rem; margin: 0; }
+.api-notes li { margin-bottom: 0.6rem; }
+
+code {
+  font-family: monospace;
+  font-size: 0.85em;
+  background: var(--bg);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  overflow-wrap: anywhere;
+}
+
+/* ===== Links ===== */
+a {
+  color: var(--accent);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+a:hover {
+  color: var(--accent2);
+  text-decoration: underline;
+}
+
+/* ===== Dashboard grid (DevolutionDashboard.html) ===== */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.dashboard .card { min-width: 0; }
+.dashboard figure { margin: 0; }
+.caption {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin: 0.75rem 0 0;
+}
+
+/* ===== Small screens (phones) ===== */
+@media (max-width: 900px) {
+  .dashboard { grid-template-columns: 1fr; }
+}
+@media (max-width: 800px) {
+  .task { grid-template-columns: 1fr; }
+  body  { padding-top: 30px; }
+  .big  { font-size: 2em; }
+  h2    { font-size: 1.35em; }
 }

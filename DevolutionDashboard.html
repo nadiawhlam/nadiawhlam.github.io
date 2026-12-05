@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Devolved Northern Ireland | Nadia Lam</title>
+
+    <link rel="stylesheet" type="text/css" href="index.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <p class="eyebrow">#06. Loops. Build a UK devolution dashboard</p>
+        <h1 class="big">Devolved Northern Ireland</h1>
+        <p>Six time series from the NISRA Data Portal, one for each of six areas of daily life in Northern Ireland: population, housing, justice, work, the economy and health.</p>
+        <p class="links">
+            <a href="portfolio.html">&larr; Back to portfolio</a> |
+            <a href="https://colab.research.google.com/drive/1cndRQblVyImmD9CzN9NB86I3DR-QxHSP?usp=sharing" target="_blank">Colab notebook (data download)</a>
+        </p>
+    </header>
+
+    <main class="dashboard">
+
+        <article class="card">
+            <figure id="c1"></figure>
+            <p class="caption">Census years only. Source: NISRA Data Portal, table CPNI01.</p>
+        </article>
+
+        <article class="card">
+            <figure id="c2"></figure>
+            <p class="caption">Source: NISRA Data Portal, table LPSHPI01 (Northern Ireland, standardised price).</p>
+        </article>
+
+        <article class="card">
+            <figure id="c3"></figure>
+            <p class="caption">Financial years are shown at 1 April of the starting year. Source: NISRA Data Portal, table PRCHOM.</p>
+        </article>
+
+        <article class="card">
+            <figure id="c4"></figure>
+            <p class="caption">Four of the Assembly Areas, chosen to show the spread. Source: NISRA Data Portal, table INDEMPRATEAA.</p>
+        </article>
+
+        <article class="card">
+            <figure id="c5"></figure>
+            <p class="caption">Source: NISRA Data Portal, table NICEI. Quarterly index, 2023 = 100.</p>
+        </article>
+
+        <article class="card">
+            <figure id="c6"></figure>
+            <p class="caption">Three-year periods, shown at the start year. Source: NISRA Data Portal, table SARCAUSEAA.</p>
+        </article>
+
+    </main>
+
+    <script>
+        const baseUrl = "https://raw.githubusercontent.com/nadiawhlam/nadiawhlam.github.io/refs/heads/main/";
+
+        const charts = [
+            { id: "c1", file: "dev_CPNI01.json",
+              title: "Population", subtitle: "Persons living in Northern Ireland at each census",
+              yTitle: "Population", points: true, single: true, zero: true },
+            { id: "c2", file: "dev_LPSHPI01.json",
+              title: "Housing", subtitle: "Standardised house price, £, by quarter",
+              yTitle: "£", single: true, zero: true },
+            { id: "c3", file: "dev_PRCHOM.json",
+              title: "Policing and justice", subtitle: "Homicide victims recorded by the police, by financial year",
+              yTitle: "Victims", points: true, single: true, zero: true },
+            { id: "c4", file: "dev_INDEMPRATEAA.json",
+              title: "Work", subtitle: "Employment rate, ages 16 to 64, selected Assembly Areas",
+              yTitle: "% in employment", points: true, zero: false },
+            { id: "c5", file: "dev_NICEI.json",
+              title: "The economy", subtitle: "Composite Economic Index (2023 = 100)",
+              yTitle: "Index", zero: false },
+            { id: "c6", file: "dev_SARCAUSEAA.json",
+              title: "Health", subtitle: "Circulatory disease admissions per 100,000 people under 75",
+              yTitle: "Per 100,000", points: true, zero: true }
+        ];
+
+        const templateSpec = {
+            "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+            "width": "container",
+            "height": 240,
+            "autosize": {"type": "fit", "contains": "padding"},
+            "data": {"url": ""},
+            "title": {"text": "", "subtitle": "", "anchor": "start", "fontSize": 16, "subtitleFontSize": 11, "subtitleColor": "#555555"},
+            "mark": {"type": "line", "strokeWidth": 2, "point": false},
+            "encoding": {
+                "x": {"field": "date", "type": "temporal", "title": null, "axis": {"format": "%Y", "labelOverlap": true, "tickCount": 5}},
+                "y": {"field": "value", "type": "quantitative", "title": "", "scale": {"zero": true}},
+                "color": {
+                    "field": "series", "type": "nominal", "title": null,
+                    "scale": {"range": ["#187292", "#BD6517", "#A8688A", "#8CA4A4"]},
+                    "legend": {"orient": "bottom", "columns": 2, "labelLimit": 220}
+                },
+                "tooltip": [
+                    {"field": "series", "type": "nominal", "title": "Series"},
+                    {"field": "date", "type": "temporal", "title": "Date"},
+                    {"field": "value", "type": "quantitative", "title": "Value"}
+                ]
+            },
+            "config": {"view": {"stroke": null}}
+        };
+
+        for (let i = 0; i < charts.length; i++) {
+            const chart = charts[i];
+
+            const spec = JSON.parse(JSON.stringify(templateSpec));   // copy the template
+            spec.data.url = baseUrl + chart.file;
+            spec.title.text = chart.title;
+            spec.title.subtitle = chart.subtitle;
+            spec.encoding.y.title = chart.yTitle;
+            spec.encoding.y.scale.zero = chart.zero;
+            if (chart.points) { spec.mark.point = true; }
+            if (chart.single) { spec.encoding.color.legend = null; }
+
+            vegaEmbed("#" + chart.id, spec, {actions: false}).catch(console.error);
+        }
+    </script>
+
+</body>
+</html>
