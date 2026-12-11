@@ -1,0 +1,241 @@
+name,latitude,longitude,capacity_mw,primary_fuel,fuel_category
+Pembroke,51.685,-4.99,2180.0,Gas,Gas
+Dinorwig,53.1181,-4.1032,1800.0,Hydro,Hydro
+Dinorwig,53.1186,-4.1139,1728.0,Hydro,Hydro
+Aberthaw B,51.3873,-3.4049,1586.0,Coal,Coal
+Connahs Quay,53.2317,-3.0815,1380.0,Gas,Gas
+Severn Power,51.5475,-2.975,850.0,Gas,Gas
+Baglan Bay CCGT,51.6145,-3.8352,520.0,Gas,Gas
+Deeside,53.2332,-3.0547,515.0,Gas,Gas
+Ffestiniog,52.9807,-3.9686,360.0,Hydro,Hydro
+Barry,51.4089,-3.2301,235.0,Gas,Gas
+Uskmouth Power,51.5491,-2.9705,230.0,Coal,Coal
+Pen y Cymoedd,51.6555,-3.6957,228.0,Wind,Wind
+Shotwick,53.2409,-3.0227,72.21,Solar,Solar
+Cefn Croes,52.405,-3.7507,59.0,Wind,Wind
+Brechfa Forest West,51.9606,-4.1234,57.4,Wind,Wind
+Rheidol,52.4076,-3.8772,55.98,Hydro,Hydro
+Aberthaw GT,51.3875,-3.4068,51.0,Gas,Gas
+Margam Green Energy Plant,51.5633,-3.7479,40.0,Biomass,Biomass
+Brenig Wind Farm (Resubmission),53.109,-3.5031,37.6,Wind,Wind
+Maentwrog,52.946,-3.9879,35.3,Hydro,Hydro
+Aberthaw Power Station Biomass,51.3875,-3.4066,35.0,Biomass,Biomass
+Mynydd y Betws,51.7728,-3.929,34.5,Wind,Wind
+Garreg Lwyd,52.4131,-3.2841,34.0,Wind,Wind
+Carno,52.5494,-3.6082,33.6,Wind,Wind
+Mynydd Y Gwair Wind Farm (resubmission),51.7492,-3.9381,32.8,Wind,Wind
+Baglan Bay OCGT,51.5924,-3.7802,32.3,Gas,Gas
+Ffynnon Oer,51.683,-3.6287,32.0,Wind,Wind
+Dolgarrog,53.1912,-3.8426,32.0,Hydro,Hydro
+Fenton Home Farm,51.8195,-4.9189,31.3,Solar,Solar
+Llandinam Windfarm,52.4421,-3.4308,31.0,Wind,Wind
+Trident Park,51.4726,-3.1506,30.0,Waste,Biomass
+Maesgwyn,51.7365,-3.6596,26.0,Wind,Wind
+Pant y wal,51.6129,-3.505,25.0,Wind,Wind
+Tirgwynt,52.6105,-3.4791,24.6,Wind,Wind
+Tiers Cross Solar Farm,51.7491,-5.0407,24.0,Solar,Solar
+Maerdy,51.6978,-3.5179,24.0,Wind,Wind
+Blaengwen (Re-Submission),51.9778,-4.238,23.0,Wind,Wind
+Alltwalis,51.8555,-4.3053,23.0,Wind,Wind
+Mynydd Bwllfa Wind Farm - Resubmission,51.7147,-3.5098,22.5,Wind,Wind
+Tir Mostyn & Foel Goch,53.117,-3.4911,21.25,Wind,Wind
+Llanbabo Wind Farm,53.3544,-4.4656,20.4,Wind,Wind
+Llyn Alaw,53.3534,-4.4379,20.4,Wind,Wind
+Pant y wal extension,51.5872,-3.522,20.0,Wind,Wind
+Llynfi Renewable Energy Park  Land at Mynydd Caerau,51.6449,-3.6211,18.0,Wind,Wind
+Caeremlyn Solar Farm,51.8279,-4.6334,18.0,Solar,Solar
+Uskmouth Power Station,51.5485,-2.9492,18.0,Biomass,Biomass
+Fforch Nest Wind Farm pt2,51.6065,-3.496,17.5,Wind,Wind
+Carno 'A' Wind Farm,52.5423,-3.5792,16.8,Wind,Wind
+Bryn Du,52.4147,-3.707,16.4,Wind,Wind
+Parc Adfer EfW,53.2368,-3.0343,16.0,Waste,Biomass
+Carno 'A'and 'B' Wind Farm  (Extension),52.5423,-3.5792,15.6,Wind,Wind
+Cemmaes,52.6579,-3.6721,15.3,Wind,Wind
+Cemmaes 'C' Wind Farm,52.6399,-3.6743,15.3,Wind,Wind
+Court Colman solar park,51.5227,-3.6187,15.0,Solar,Solar
+Bryn yr Odyn Solar Farm,53.2333,-4.4047,15.0,Solar,Solar
+Brynteg,51.7128,-4.1781,14.79,Solar,Solar
+Mynydd Clogau,52.5784,-3.4285,14.5,Wind,Wind
+Western Wood Energy Plant,51.5675,-3.7626,14.0,Biomass,Biomass
+Hafod-Y-Dafal Farm,51.7258,-3.1582,14.0,Solar,Solar
+Parciau Farm Solar Park,53.1653,-4.2414,13.9,Solar,Solar
+Clawdd Ddu,51.7708,-4.038,13.52,Solar,Solar
+Hendai Farm,51.6745,-3.2765,13.4,Solar,Solar
+Bodorgan Solar Farm,53.1787,-4.4148,12.6,Solar,Solar
+Shoals Hook Farm,51.8135,-4.9417,12.1,Solar,Solar
+Mynydd Portref Wind Farm extension,51.5604,-3.4496,12.0,Wind,Wind
+Moel Maelogen A Phase 2,53.1363,-3.725,11.7,Wind,Wind
+Hendre Fawr Farm,51.7409,-3.5913,11.6,Solar,Solar
+Rudbaxton Solar Park,51.8501,-4.9524,10.8,Solar,Solar
+Manor Farm (Monmouthshire),51.8346,-2.9253,10.5,Solar,Solar
+Mynydd Gorddu,52.4663,-3.971,10.2,Wind,Wind
+Cwmcaesingrug Farm,51.6351,-3.1698,10.0,Solar,Solar
+Bryn Titli,52.3672,-3.5656,10.0,Wind,Wind
+Fforch Nest Wind Farm pt1,51.611,-3.4947,10.0,Wind,Wind
+Hoplass Farm,51.6698,-5.0127,10.0,Solar,Solar
+Mynydd Portref,51.5564,-3.4597,9.35,Wind,Wind
+Llangwyryfon,52.3069,-4.0292,9.35,Wind,Wind
+Teyrdan,53.268,-3.686,9.3,Solar,Solar
+Wern Ddu Wind Farm,53.0255,-3.4059,9.2,Wind,Wind
+Liberty Steel Power Station,51.5611,-2.9625,9.0,Biomass,Biomass
+Cefn Betingau Farm,51.7942,-3.9437,9.0,Solar,Solar
+Taff Ely,51.5694,-3.4648,9.0,Wind,Wind
+Penrhiwarwydd Farm,51.6327,-3.1582,8.5,Solar,Solar
+Court Farm (Resubmission),51.6011,-2.8787,8.5,Solar,Solar
+Parc Cynog Extension,51.7592,-4.5337,8.4,Wind,Wind
+Lower House,51.7342,-2.9459,8.22,Solar,Solar
+Wear Point,51.7021,-4.9965,8.2,Wind,Wind
+Mynydd Brombil,51.583,-3.7457,8.0,Wind,Wind
+Buckwell,51.6638,-2.8365,8.0,Solar,Solar
+Llwyn Du Solar Farm,52.1084,-4.5236,8.0,Solar,Solar
+Chapel Hill,51.6423,-4.9484,8.0,Solar,Solar
+Abergelli,51.7007,-3.9476,7.68,Solar,Solar
+West Farm,51.6987,-4.9012,7.63,Solar,Solar
+Sutton Mawr Farm,51.4186,-3.327,7.5,Solar,Solar
+Maesgwyn solar farm,51.7658,-3.6212,7.5,Solar,Solar
+Cuckoo Grove Farm,51.8099,-5.0074,7.5,Solar,Solar
+Garn Solar Farm,51.4537,-3.3886,7.4,Solar,Solar
+Trench Farm,52.9454,-2.9179,7.2,Solar,Solar
+West Hall Solar Farm,51.3949,-3.4049,7.0,Solar,Solar
+Trecatti,51.7431,-3.2814,7.0,Waste,Biomass
+Weycock Road,51.4178,-3.3075,7.0,Solar,Solar
+Pen-Y-Cae,51.7874,-4.0291,6.76,Solar,Solar
+Home Farm,51.4745,-3.2928,6.7,Solar,Solar
+Crugmore Farm,52.0918,-4.6206,6.4,Solar,Solar
+Penrhys Wind Farm/Ferndale Power Factory,51.6511,-3.4512,6.4,Wind,Wind
+Saron,51.7953,-4.0184,6.33,Solar,Solar
+SPD 4 Gelliwern,51.7,-3.9928,6.24,Solar,Solar
+Golden Hill,51.6849,-4.9078,6.2,Solar,Solar
+Yerbeston Gate Farm,51.7473,-4.7945,6.1,Solar,Solar
+Rhyd-y-Pandy Solar Farm,51.6965,-3.9394,6.0,Solar,Solar
+Rhewl Farm,51.634,-2.7312,6.0,Solar,Solar
+Llynfi Afan Renewable Energy Park,51.6427,-3.6147,6.0,Wind,Wind
+AMBLESTON SOLAR PANELS,51.8992,-4.8665,6.0,Solar,Solar
+Pen-Y-Fan A,51.7008,-3.1691,6.0,Solar,Solar
+Whitton Mawr,51.4413,-3.324,6.0,Solar,Solar
+Crundale / Fenton Home Farm (extension),51.8236,-4.9284,5.9,Solar,Solar
+Land South Of Bryn Cyrnau Isaf (resubmission),51.8338,-4.2807,5.9,Solar,Solar
+Oak Grove Farm,51.6107,-2.7209,5.7,Solar,Solar
+Trysglwyn,53.3748,-4.3465,5.6,Wind,Wind
+Cardiff Waste Water Treatment,51.4855,-3.1464,5.5,Waste,Biomass
+Pentre farm,51.7587,-4.1224,5.5,Solar,Solar
+Wrexham Social Housing PV,53.0409,-2.9899,5.4,Solar,Solar
+Dyffryn Brodyn,51.9112,-4.5907,5.4,Wind,Wind
+Wogaston Solar Farm,51.6685,-5.0209,5.3,Solar,Solar
+Little Neath,51.662,-5.01,5.1,Solar,Solar
+Parc Cynog,51.7592,-4.5337,5.0,Solar,Solar
+Pant-Y-Moch Farm,51.5998,-3.7646,5.0,Solar,Solar
+Rosedew Farm,51.3976,-3.4707,5.0,Solar,Solar
+Solutia,51.5666,-2.9626,5.0,Wind,Wind
+Mamhilad Solar Farm,51.7126,-2.9935,5.0,Solar,Solar
+Cwm Derwyn Farm,51.4162,-3.3144,5.0,Solar,Solar
+Llancadle Farm,51.4066,-3.3862,5.0,Solar,Solar
+Berthlwyd Farm,51.5834,-3.3322,5.0,Solar,Solar
+Southbrook Solar Farm,51.5873,-2.7227,5.0,Solar,Solar
+Biglis Farm,51.4233,-3.2395,5.0,Solar,Solar
+Baglan Bay Solar Farm - Phase 1,51.6094,-3.8295,5.0,Solar,Solar
+Popehill Farm,51.7737,-4.9877,5.0,Solar,Solar
+Port of Barry (Resubmission) - Site 2,51.3962,-3.2543,5.0,Solar,Solar
+Penycae Solar Farm,52.9888,-3.0596,5.0,Solar,Solar
+Ffos Las,51.725,-4.2386,5.0,Solar,Solar
+Brynwhilach solar park,51.6866,-3.9582,5.0,Solar,Solar
+Nanthenfoel Farms,52.1511,-4.1352,5.0,Solar,Solar
+Newton Down,51.5022,-3.669,5.0,Wind,Wind
+Land At Cwm Bargoed,51.7461,-3.3172,5.0,Solar,Solar
+North Tenement,51.7771,-4.9882,5.0,Solar,Solar
+Jordanston Solar Farm,51.6754,-4.7959,5.0,Solar,Solar
+Kinmel 1 CIC,53.2868,-3.5252,5.0,Solar,Solar
+Liddeston Ridge Solar Park (Milford Haven),51.7184,-5.0439,5.0,Solar,Solar
+Land Opposite Tyn Y Pistyll,52.9874,-3.0704,5.0,Solar,Solar
+Kinmel 2 CIC,53.2868,-3.5252,5.0,Solar,Solar
+Hadley Farm,52.9609,-2.7241,5.0,Solar,Solar
+Woden Park,51.4679,-3.2432,4.99,Solar,Solar
+Cwrt Henllys,51.6214,-3.0794,4.99,Solar,Solar
+Nefyn (Tyddyn Cae),52.9138,-4.4789,4.92,Solar,Solar
+Newport (Began Road),51.5508,-3.1003,4.9,Solar,Solar
+Upper Pant-Ysgawen Farm/Crumlin,51.6718,-3.1523,4.9,Solar,Solar
+Oak Cottage,51.8233,-4.8613,4.87,Solar,Solar
+Pen Rhiw,51.6725,-3.3811,4.75,Solar,Solar
+Mynydd Y Gwrhyd Windfarm (resubmission),51.7784,-3.8472,4.7,Wind,Wind
+Ystgellog Farm Wind Farm,53.3938,-4.4003,4.6,Wind,Wind
+Maes Bach,51.5639,-3.2916,4.56,Solar,Solar
+Port of Barry (Resubmission) - Site 1,51.3962,-3.2543,4.5,Solar,Solar
+Llyn Celyn,52.9438,-3.6712,4.5,Hydro,Hydro
+Llyn Brianne Dam,52.1203,-3.7699,4.4,Hydro,Hydro
+Fferm Bryn Bachau,52.9075,-4.334,4.4,Solar,Solar
+Langton (FIT),51.9647,-4.9931,4.35,Solar,Solar
+William's Farm,53.029,-2.9213,4.2,Solar,Solar
+Manmoel Road Solar Park,51.7037,-3.1793,4.1,Solar,Solar
+Pen Bryn Oer Wind Farm,51.7749,-3.2759,4.0,Wind,Wind
+Land to North West of Lodge Farm (Park Farm),51.6198,-2.9922,4.0,Solar,Solar
+Lamby Way Landfill Site,51.4983,-3.1222,4.0,Waste,Biomass
+Sesswick A,53.0318,-2.9146,4.0,Solar,Solar
+Agricultural Land at Trecastle,51.5238,-3.4252,4.0,Solar,Solar
+Oakdale,51.6869,-3.1714,4.0,Wind,Wind
+Cockett Valley,51.637,-4.013,4.0,Solar,Solar
+Llancayo Solar Farm,51.7227,-2.9165,3.9,Solar,Solar
+Blaen Bowi Wind Farm,51.9971,-4.4413,3.9,Wind,Wind
+Caegarw,51.5377,-3.7163,3.9,Solar,Solar
+Braich Ddu,52.5951,-3.9576,3.9,Wind,Wind
+Caergarw Farm,51.5401,-3.6997,3.8,Solar,Solar
+Stormy Down Solar Farm,51.512,-3.6708,3.8,Solar,Solar
+Toyota Motor Manufacturing Uk - Deeside,53.2279,-3.0248,3.8,Solar,Solar
+Treguff,51.4308,-3.4073,3.74,Solar,Solar
+Parc Cynog,51.7569,-4.5297,3.6,Wind,Wind
+Land NW Of Pickhill Bridge Farm,53.0242,-2.9255,3.6,Solar,Solar
+Gelli Gron,52.9348,-4.354,3.6,Solar,Solar
+Corntown Farm,51.4796,-3.5305,3.4,Solar,Solar
+Redcourt Farm,51.8493,-4.3548,3.3,Solar,Solar
+Castle Pill - Repowering,51.72,-5.0128,3.2,Wind,Wind
+Felinfach,52.1972,-4.1689,3.2,Biomass,Biomass
+PwllfaWatkin Landfill Gas Site,51.7355,-3.8602,3.2,Waste,Biomass
+Blazer Fuels,53.1213,-3.323,3.0,Biomass,Biomass
+Bronwylfa Reservoir,53.0318,-3.0594,3.0,Solar,Solar
+Stormy Down (Waste AD),51.5072,-3.6713,3.0,Biomass,Biomass
+Elan Valley Hydro Scheme,52.2946,-3.6144,2.9,Hydro,Hydro
+Llandulas Landfill Scheme,53.2922,-3.6367,2.9,Waste,Biomass
+Land at Morfa Camp,52.59,-4.0967,2.8,Solar,Solar
+Silent Valley Landfill Scheme,51.7557,-3.1821,2.7,Waste,Biomass
+Brynpica Landfill Site,51.6579,-3.4832,2.7,Waste,Biomass
+Moel Maelogen A,53.1363,-3.725,2.6,Wind,Wind
+Land at Darran Farm,51.6882,-3.1804,2.6,Solar,Solar
+Hafoty Ucha '2' and '3' Wind Turbine,52.9962,-3.5883,2.6,Wind,Wind
+Nash Waste Water Treatment Works Turbine,51.5511,-2.9591,2.5,Wind,Wind
+Langstone Court Road Solar Farm,51.6009,-2.9121,2.5,Solar,Solar
+Maesgwyn Wind Farm - extension,51.7406,-3.6442,2.5,Wind,Wind
+Land West of Roberts Wall Far,51.6712,-4.7464,2.5,Solar,Solar
+Withyhedge Generation Plant,51.8577,-4.9522,2.4,Waste,Biomass
+G24 Innovations Turbine,51.5067,-3.1042,2.3,Wind,Wind
+Pen y Bont,52.9671,-3.0556,2.3,Waste,Biomass
+ANP Newport Wind Turbine,51.5559,-2.9738,2.3,Wind,Wind
+Land At Court Farm,51.4979,-3.5174,2.2,Solar,Solar
+Briton / Neath,51.6431,-3.8325,2.2,Waste,Biomass
+Ruabon,52.9977,-3.0444,2.1,Waste,Biomass
+Cardiff Organic Waste Treatment Project (resubmission),51.4772,-3.1365,2.0,Biomass,Biomass
+Docksway Landfill Scheme,51.5623,-3.004,2.0,Waste,Biomass
+Clearwell Farm - solar,51.5617,-3.0894,2.0,Solar,Solar
+Flint Landfill Site Castle Park,53.256,-3.1392,2.0,Solar,Solar
+Morfa Farm,51.4216,-3.4977,2.0,Solar,Solar
+Briton Ferry,51.6422,-3.831,2.0,Waste,Biomass
+Kingspan,53.2897,-3.2008,1.8,Wind,Wind
+Seaview Farm,51.4955,-3.6958,1.7,Solar,Solar
+Lawrence Landfill,51.7745,-5.0008,1.6,Wind,Wind
+Princes Gate Spring Water,51.772,-4.6844,1.6,Wind,Wind
+Pont Andrew,51.7753,-4.1376,1.54,Solar,Solar
+Aldi - Cardiff,51.5002,-3.1181,1.5,Solar,Solar
+West of Rhiwfelin Fach Farm,51.5589,-3.3914,1.5,Wind,Wind
+Aberporth Solar Farm,52.1234,-4.5632,1.5,Solar,Solar
+Longlands Lane,51.5633,-3.7479,1.5,Wind,Wind
+Bodtegir,53.0175,-3.4988,1.5,Wind,Wind
+Gelliargwellt Uchaf Farm AD,51.6645,-3.2693,1.4,Biomass,Biomass
+Dura Park Bynea Industrial Site,51.6676,-4.0897,1.4,Solar,Solar
+Nant y Caws Landfill Site,51.8369,-4.2192,1.4,Waste,Biomass
+Rhug Estate,52.9875,-3.4446,1.2,Solar,Solar
+Tythegston Landfill Site,51.4964,-3.6566,1.2,Waste,Biomass
+Knolton Farmhouse Cheese Solar Farm,52.9588,-2.9559,1.0,Solar,Solar
+Bryn Pica AD / Tomorrow's Valley (Waste AD) - resubmission,51.7383,-3.436,1.0,Biomass,Biomass
+Rhosygilwen Solar Farm,52.0352,-4.6212,1.0,Solar,Solar
+Lodge Farm 1,51.7263,-5.0609,1.0,Wind,Wind
+Killan Farm Solar Array Extens,51.6265,-4.0459,1.0,Solar,Solar
+Waen Biogas (Waste AD),53.2632,-3.4263,1.0,Biomass,Biomass
+Priest Weston,52.5693,-3.0504,1.0,Solar,Solar
